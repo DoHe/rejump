@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+.mypy_cache/
